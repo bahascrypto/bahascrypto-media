@@ -1,0 +1,323 @@
+1
+00:00:00,600 --> 00:00:03,844
+On a dating app, a beautiful woman says hello.
+
+2
+00:00:04,084 --> 00:00:08,620
+But the person typing is most likely a man, in a shophouse in Solo Baru, Indonesia.
+
+3
+00:00:09,120 --> 00:00:12,954
+Police say this network trapped 133 people.
+
+4
+00:00:13,194 --> 00:00:16,349
+The take: about Rp41 billion.
+
+5
+00:00:16,849 --> 00:00:19,383
+Suspicious victims could ask for a video call.
+
+6
+00:00:19,623 --> 00:00:22,431
+And the woman who appeared on screen was real.
+
+7
+00:00:23,231 --> 00:00:24,476
+So where was the trick?
+
+8
+00:00:24,716 --> 00:00:28,179
+The answer lies in how they worked, much like a factory.
+
+9
+00:00:28,979 --> 00:00:31,355
+Wednesday, May 20, 2026.
+
+10
+00:00:31,595 --> 00:00:35,977
+Central Java cyber police raided an office in Solo Baru, Sukoharjo.
+
+11
+00:00:36,477 --> 00:00:38,141
+The name: PT Digi Global Konsultan.
+
+12
+00:00:38,381 --> 00:00:40,957
+From outside, an ordinary consulting firm.
+
+13
+00:00:41,457 --> 00:00:46,348
+But from that office and six boarding houses, police seized 140 phones.
+
+14
+00:00:46,588 --> 00:00:48,929
+Plus 123 computers.
+
+15
+00:00:49,429 --> 00:00:51,196
+Thirty-eight people were arrested.
+
+16
+00:00:51,436 --> 00:00:55,840
+27 Indonesians, 7 Nepalis and 4 from Myanmar.
+
+17
+00:00:56,640 --> 00:00:58,419
+Now, inside the factory.
+
+18
+00:00:58,659 --> 00:01:00,189
+Laid out in order, there were four stages.
+
+19
+00:01:00,689 --> 00:01:02,192
+Stage one: find.
+
+20
+00:01:02,432 --> 00:01:05,858
+Marketing assistants set up fake accounts on dating apps
+
+21
+00:01:05,858 --> 00:01:08,979
+and Facebook, then moved chats to private messages.
+
+22
+00:01:09,479 --> 00:01:10,663
+Stage two: get close.
+
+23
+00:01:10,903 --> 00:01:14,265
+Marketing staff took over and built a romance.
+
+24
+00:01:14,505 --> 00:01:17,284
+Police say most of them were men.
+
+25
+00:01:17,784 --> 00:01:19,656
+Then the victim asks for a video call.
+
+26
+00:01:19,896 --> 00:01:21,804
+This is usually where a scammer gets caught.
+
+27
+00:01:22,304 --> 00:01:24,910
+But this network had a real model ready.
+
+28
+00:01:25,150 --> 00:01:28,453
+When a victim had doubts, the chat was handed to her.
+
+29
+00:01:28,953 --> 00:01:32,078
+One of the suspects, police say, is a former celebrity.
+
+30
+00:01:32,318 --> 00:01:35,259
+Her pay was put at about Rp7 million to Rp30
+
+31
+00:01:35,259 --> 00:01:38,936
+million a month, depending on what victims handed over.
+
+32
+00:01:39,736 --> 00:01:41,605
+Stage three: pitch the investment.
+
+33
+00:01:41,845 --> 00:01:45,464
+Victims were sent to a convincing crypto trading site.
+
+34
+00:01:45,704 --> 00:01:49,116
+Police say the site was fake and its system rigged.
+
+35
+00:01:49,616 --> 00:01:51,207
+Stage four: lock the money.
+
+36
+00:01:51,447 --> 00:01:55,739
+Deposits belonged to the network, and team leaders could block withdrawals.
+
+37
+00:01:56,539 --> 00:01:58,843
+The method has a cruel name: pig butchering.
+
+38
+00:01:59,083 --> 00:02:02,125
+Roughly, fattening the pig before the slaughter.
+
+39
+00:02:02,365 --> 00:02:04,864
+Make the victim comfortable first, then take the money.
+
+40
+00:02:05,664 --> 00:02:07,163
+Does it work often?
+
+41
+00:02:07,403 --> 00:02:09,743
+Rarely, and that was no problem for them.
+
+42
+00:02:10,243 --> 00:02:13,086
+Police say about 5,000 people were targeted.
+
+43
+00:02:13,326 --> 00:02:17,751
+Recorded victims: 133. Less than 3 percent.
+
+44
+00:02:18,251 --> 00:02:23,496
+But on average, each victim lost about $17,500.
+
+45
+00:02:23,736 --> 00:02:26,121
+That is more than Rp300 million per person.
+
+46
+00:02:26,621 --> 00:02:28,320
+The targets were Americans.
+
+47
+00:02:28,560 --> 00:02:30,707
+So police brought in the FBI.
+
+48
+00:02:31,207 --> 00:02:35,766
+In September, 38 suspects were handed to prosecutors in Sukoharjo.
+
+49
+00:02:36,006 --> 00:02:38,954
+They face up to 12 years in prison.
+
+50
+00:02:39,194 --> 00:02:41,909
+Guilty or not, that is for the court to decide.
+
+51
+00:02:42,809 --> 00:02:45,572
+One office closed, but the method keeps evolving.
+
+52
+00:02:45,812 --> 00:02:50,096
+This month, security firm ESET exposed a more dangerous version.
+
+53
+00:02:50,596 --> 00:02:52,021
+It is called AuroraEx.
+
+54
+00:02:52,261 --> 00:02:56,613
+A fake investment platform you could only join with an invite code.
+
+55
+00:02:57,113 --> 00:02:59,548
+In late October, its operators claimed they had been hacked.
+
+56
+00:02:59,788 --> 00:03:04,466
+Withdrawals stopped, the site closed, and users were told to install an app.
+
+57
+00:03:05,166 --> 00:03:06,650
+The app was the trap.
+
+58
+00:03:06,890 --> 00:03:09,075
+On Android, it tried to take over the
+
+59
+00:03:09,075 --> 00:03:11,969
+phone, then streamed the screen to the attackers.
+
+60
+00:03:12,469 --> 00:03:15,051
+On iPhone, it posed as a free VPN.
+
+61
+00:03:15,291 --> 00:03:19,398
+The target: data from more than 150 crypto wallet apps.
+
+62
+00:03:19,898 --> 00:03:21,522
+The number of victims is unknown.
+
+63
+00:03:21,762 --> 00:03:25,090
+But the difference is clear. Before, you had to send the money yourself.
+
+64
+00:03:25,330 --> 00:03:27,577
+Now, installing an app may be enough.
+
+65
+00:03:28,477 --> 00:03:32,536
+In Indonesia, the anti-scam centre run with regulator
+
+66
+00:03:32,536 --> 00:03:35,829
+OJK has received more than 780,000 reports.
+
+67
+00:03:36,329 --> 00:03:41,023
+Funds blocked: about Rp950 billion.
+
+68
+00:03:41,263 --> 00:03:45,087
+Returned to victims so far: only about Rp210 billion.
+
+69
+00:03:45,887 --> 00:03:48,424
+So prevention is better. Three things.
+
+70
+00:03:48,664 --> 00:03:50,457
+First, a video call is not proof.
+
+71
+00:03:50,697 --> 00:03:52,633
+The face can be real. The intention may not be.
+
+72
+00:03:53,133 --> 00:03:57,024
+Second, if a new acquaintance starts talking investment, stop there.
+
+73
+00:03:57,264 --> 00:03:59,324
+Check the platform's licence with OJK first.
+
+74
+00:03:59,824 --> 00:04:02,565
+Third, never install apps from outside the official
+
+75
+00:04:02,565 --> 00:04:04,608
+store, least of all to withdraw money.
+
+76
+00:04:04,848 --> 00:04:09,016
+And if you have already transferred, call your bank at once, then report it.
+
+77
+00:04:09,816 --> 00:04:10,905
+So where was the trick?
+
+78
+00:04:11,145 --> 00:04:13,407
+The face was real. The conversation was real.
+
+79
+00:04:13,647 --> 00:04:17,059
+What was fake was the love, and the place the victims put their money.
+
+80
+00:04:17,559 --> 00:04:20,008
+Ever met someone who suddenly brought up crypto?
+
+81
+00:04:20,248 --> 00:04:21,246
+Tell us in the comments.
