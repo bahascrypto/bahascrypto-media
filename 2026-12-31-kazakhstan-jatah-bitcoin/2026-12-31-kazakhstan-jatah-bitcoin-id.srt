@@ -1,0 +1,279 @@
+1
+00:00:00,600 --> 00:00:05,478
+Januari 2022, Kazakhstan memutus listrik para penambang Bitcoin.
+
+2
+00:00:05,718 --> 00:00:09,868
+Hampir lima tahun kemudian, negara yang sama meminta jatah Bitcoin mereka.
+
+3
+00:00:10,368 --> 00:00:15,250
+Tanggal 29 Desember, wakil perdana menterinya mengumumkan kabar ini.
+
+4
+00:00:15,490 --> 00:00:18,840
+Sebagian Bitcoin hasil tambang mulai masuk ke cadangan negara.
+
+5
+00:00:19,340 --> 00:00:21,861
+Berapa banyak? Pemerintahnya belum menyebutkan.
+
+6
+00:00:22,101 --> 00:00:25,281
+Jadi, kami coba hitung sendiri. Hasilnya di luar dugaan.
+
+7
+00:00:26,181 --> 00:00:28,444
+Mundur dulu ke tahun 2021.
+
+8
+00:00:28,684 --> 00:00:33,029
+China melarang penambangan Bitcoin, dan para penambang harus mencari rumah baru.
+
+9
+00:00:33,529 --> 00:00:35,243
+Banyak yang menyeberang ke Kazakhstan.
+
+10
+00:00:35,483 --> 00:00:39,026
+Listriknya murah, dan sebagian besar berasal dari batu bara.
+
+11
+00:00:39,526 --> 00:00:46,105
+Pada Agustus 2021, sekitar 18 persen daya komputasi Bitcoin dunia ada di sana.
+
+12
+00:00:46,345 --> 00:00:47,821
+Hanya kalah dari Amerika Serikat.
+
+13
+00:00:48,621 --> 00:00:50,900
+Masalahnya, mesin tambang tidak pernah tidur.
+
+14
+00:00:51,140 --> 00:00:55,106
+Dalam sepuluh bulan, pemakaian listrik negara itu naik 8 persen.
+
+15
+00:00:55,346 --> 00:00:58,127
+Biasanya, naiknya hanya sekitar 2 persen setahun.
+
+16
+00:00:58,627 --> 00:01:00,453
+Pemadaman bergilir pun mulai terjadi.
+
+17
+00:01:00,953 --> 00:01:05,580
+Awal Januari 2022, kerusuhan pecah karena harga bahan bakar.
+
+18
+00:01:05,820 --> 00:01:09,059
+Pemerintah mematikan internet, dan mesin tambang ikut terputus.
+
+19
+00:01:09,299 --> 00:01:13,796
+Daya komputasi di kelompok tambang besar dunia turun sekitar 14 persen.
+
+20
+00:01:14,296 --> 00:01:16,813
+Beberapa minggu kemudian, giliran listriknya.
+
+21
+00:01:17,053 --> 00:01:20,476
+Operator jaringan listrik memutus pasokan ke para penambang.
+
+22
+00:01:20,976 --> 00:01:24,696
+Lebih dari seratus tambang yang tidak terdaftar berhenti beroperasi.
+
+23
+00:01:24,936 --> 00:01:26,060
+Ribuan mesin disita.
+
+24
+00:01:26,960 --> 00:01:29,023
+Lalu, kenapa sekarang mereka diajak lagi?
+
+25
+00:01:29,263 --> 00:01:31,471
+Karena kali ini, negara ikut dapat bagian.
+
+26
+00:01:31,971 --> 00:01:34,106
+Programnya disebut penambangan strategis.
+
+27
+00:01:34,346 --> 00:01:39,045
+Penambang mendapat kontrak listrik sampai sepuluh tahun, dengan harga yang dibatasi.
+
+28
+00:01:39,285 --> 00:01:41,979
+Sebagai gantinya, mereka menyetor 10 persen.
+
+29
+00:01:42,479 --> 00:01:43,954
+Tapi, sepuluh persen dari apa?
+
+30
+00:01:44,194 --> 00:01:46,105
+Bukan dari semua Bitcoin yang ditambang.
+
+31
+00:01:46,345 --> 00:01:49,195
+Biaya listriknya dipotong dulu, baru sisanya dibagi.
+
+32
+00:01:49,995 --> 00:01:53,522
+Contohnya begini. Sebuah tambang menghasilkan 100 Bitcoin.
+
+33
+00:01:53,762 --> 00:01:58,033
+Biaya listriknya setara 80 Bitcoin, jadi sisanya 20.
+
+34
+00:01:58,273 --> 00:01:59,611
+Jatah negara, dua Bitcoin.
+
+35
+00:02:00,111 --> 00:02:03,368
+Sekarang, bayangkan harga Bitcoin turun 20 persen.
+
+36
+00:02:03,608 --> 00:02:06,699
+Tagihan listrik yang sama, kini setara 100 Bitcoin.
+
+37
+00:02:06,939 --> 00:02:07,935
+Jatah negara, nol.
+
+38
+00:02:08,735 --> 00:02:10,088
+Dan ini bukan sekadar contoh.
+
+39
+00:02:10,328 --> 00:02:15,691
+Sepanjang 2026, harga Bitcoin sudah turun sekitar 45 persen.
+
+40
+00:02:16,491 --> 00:02:18,663
+Jadi, berapa yang bisa didapat Kazakhstan?
+
+41
+00:02:18,903 --> 00:02:24,180
+Tambang pertamanya berdaya 90 megawatt, dan mulai beroperasi 12 September.
+
+42
+00:02:24,680 --> 00:02:28,044
+Kami anggap mesinnya paling efisien, menyala terus, dan
+
+43
+00:02:28,044 --> 00:02:30,735
+listriknya empat sen dolar per kilowatt jam.
+
+44
+00:02:30,975 --> 00:02:32,922
+Ini asumsi kami, bukan angka resmi.
+
+45
+00:02:33,422 --> 00:02:35,927
+Hasilnya, sekitar 0,2 Bitcoin sehari.
+
+46
+00:02:36,167 --> 00:02:39,017
+Dalam setahun, kira-kira tiga setengah juta dolar.
+
+47
+00:02:39,717 --> 00:02:44,303
+Padahal, cadangan kripto negara itu dirancang sebesar $700 juta.
+
+48
+00:02:44,543 --> 00:02:46,995
+Setoran setahun tadi, hanya setengah persennya.
+
+49
+00:02:47,895 --> 00:02:49,758
+Lalu, dari mana sebagian besar uangnya?
+
+50
+00:02:49,998 --> 00:02:53,257
+Dari emas dan devisa bank sentral, serta dana minyak negara.
+
+51
+00:02:53,497 --> 00:02:59,028
+Sekitar $200 juta sudah diinvestasikan, kebanyakan lewat pengelola dana kripto.
+
+52
+00:02:59,828 --> 00:03:02,141
+Kazakhstan bukan negara pertama yang mencoba.
+
+53
+00:03:02,381 --> 00:03:07,482
+Bhutan sudah menambang Bitcoin sejak 2019, dengan listrik dari air sungai.
+
+54
+00:03:07,982 --> 00:03:12,781
+Menurut pelacak dompet Arkham, simpanannya pernah mencapai 13 ribu Bitcoin.
+
+55
+00:03:13,021 --> 00:03:17,638
+Pertengahan Desember ini, yang terlihat tinggal sekitar 525.
+
+56
+00:03:18,138 --> 00:03:21,394
+Pengelolanya di Bhutan membantah sudah menjual besar-besaran.
+
+57
+00:03:21,634 --> 00:03:24,424
+Katanya, mereka masih memegang lebih dari sepuluh
+
+58
+00:03:24,424 --> 00:03:26,930
+ribu Bitcoin, hanya tempatnya yang dipindah.
+
+59
+00:03:27,430 --> 00:03:30,798
+Mana yang benar? Dari luar, belum ada yang bisa memastikan.
+
+60
+00:03:31,038 --> 00:03:33,736
+Dan Kazakhstan punya masalah yang sama. Jumlah
+
+61
+00:03:33,736 --> 00:03:36,023
+koin dan nama operatornya belum dibuka.
+
+62
+00:03:36,823 --> 00:03:38,125
+Bagaimana dengan Indonesia?
+
+63
+00:03:38,365 --> 00:03:43,471
+Menurut OJK, Bitcoin belum memenuhi syarat untuk dicatat sebagai cadangan devisa.
+
+64
+00:03:43,971 --> 00:03:48,343
+Jadi, setiap kali ada berita negara menimbun Bitcoin, tanyakan dua hal.
+
+65
+00:03:48,583 --> 00:03:51,523
+Berapa jumlahnya? Dan, di mana kita bisa mengeceknya?
+
+66
+00:03:52,423 --> 00:03:54,477
+Lalu, kenapa Kazakhstan berubah pikiran?
+
+67
+00:03:54,717 --> 00:03:56,438
+Mesinnya sama. Bitcoinnya sama.
+
+68
+00:03:56,678 --> 00:04:01,002
+Yang berubah, kini negara yang memegang sakelarnya, dan ikut menerima hasilnya.
+
+69
+00:04:01,502 --> 00:04:04,057
+Menurut Anda, Indonesia perlu ikut menambang Bitcoin?
+
+70
+00:04:04,297 --> 00:04:05,285
+Tulis di komentar.
