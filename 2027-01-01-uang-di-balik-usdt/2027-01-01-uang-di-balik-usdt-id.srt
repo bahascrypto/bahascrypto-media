@@ -1,0 +1,267 @@
+1
+00:00:00,600 --> 00:00:06,207
+Setiap hari, sebuah perusahaan kripto diperkirakan mendapat lebih dari Rp300 miliar.
+
+2
+00:00:06,447 --> 00:00:09,636
+Modalnya, uang orang lain. Mungkin termasuk uang Anda.
+
+3
+00:00:10,136 --> 00:00:12,242
+Namanya Tether, penerbit USDT.
+
+4
+00:00:12,482 --> 00:00:14,705
+Koin yang nilainya dijaga tetap satu dolar.
+
+5
+00:00:15,205 --> 00:00:18,277
+Tapi akhir tahun ini, cadangannya kembali dipertanyakan.
+
+6
+00:00:18,517 --> 00:00:22,053
+Jadi, dari mana uangnya datang, dan seberapa kuat jaminannya?
+
+7
+00:00:22,953 --> 00:00:26,262
+Bayangkan Anda membeli USDT senilai $100.
+
+8
+00:00:26,502 --> 00:00:30,824
+Di balik koin itu, ada dolar yang masuk ke Tether. Anda memegang koinnya.
+
+9
+00:00:31,324 --> 00:00:32,713
+Koin itu diam di dompet Anda.
+
+10
+00:00:32,953 --> 00:00:33,683
+Uangnya tidak.
+
+11
+00:00:34,183 --> 00:00:36,905
+Sebagian besar dipinjamkan ke pemerintah Amerika
+
+12
+00:00:36,905 --> 00:00:39,230
+Serikat, lewat surat utang jangka pendek.
+
+13
+00:00:39,470 --> 00:00:42,493
+Pemerintah Amerika membayar bunga. Yang menerima, Tether.
+
+14
+00:00:43,293 --> 00:00:46,895
+Dari $100 tadi, hasilnya kira-kira $3 setahun.
+
+15
+00:00:47,135 --> 00:00:49,550
+Bagian Anda sebagai pemegang USDT? Nol.
+
+16
+00:00:50,450 --> 00:00:52,107
+Tiga dolar memang terdengar kecil.
+
+17
+00:00:52,347 --> 00:00:56,392
+Tapi, ada sekitar seratus tujuh puluh miliar USDT yang beredar.
+
+18
+00:00:56,892 --> 00:01:03,124
+Situs data DefiLlama memperkirakan pendapatannya $507 juta, hanya dalam 30 hari.
+
+19
+00:01:03,364 --> 00:01:06,128
+Itu lebih dari Rp300 miliar setiap hari.
+
+20
+00:01:06,628 --> 00:01:11,061
+Sepanjang 2025, Tether melaporkan laba $10 miliar.
+
+21
+00:01:11,301 --> 00:01:14,112
+Padahal, karyawannya hanya sekitar 300 orang.
+
+22
+00:01:15,012 --> 00:01:19,017
+Kalau semua uangnya ditaruh di tempat aman, ceritanya selesai di sini.
+
+23
+00:01:19,257 --> 00:01:20,290
+Tapi, tidak semuanya.
+
+24
+00:01:20,790 --> 00:01:23,097
+Ini isi cadangannya per 30 September.
+
+25
+00:01:23,337 --> 00:01:29,957
+Dari setiap $100, sekitar $73 berupa surat utang Amerika dan aset setara uang tunai.
+
+26
+00:01:30,457 --> 00:01:32,276
+Sekitar $10 berupa emas.
+
+27
+00:01:32,516 --> 00:01:34,435
+Sekitar $4 berupa Bitcoin.
+
+28
+00:01:34,675 --> 00:01:38,942
+Dan $13 sisanya berupa pinjaman, saham, dan investasi lain.
+
+29
+00:01:39,742 --> 00:01:42,909
+Emas dan Bitcoin bisa untung besar. Bisa juga turun.
+
+30
+00:01:43,149 --> 00:01:44,950
+Dan akhir tahun ini, keduanya turun.
+
+31
+00:01:45,450 --> 00:01:51,123
+Dari akhir September sampai 18 Desember, Bitcoin turun sekitar 45 persen.
+
+32
+00:01:51,363 --> 00:01:53,359
+Emas turun lebih dari 12 persen.
+
+33
+00:01:53,859 --> 00:01:56,876
+Menurut hitungan CoinDesk, nilai cadangan Tether
+
+34
+00:01:56,876 --> 00:01:59,139
+bisa berkurang lebih dari $6 miliar.
+
+35
+00:01:59,379 --> 00:02:01,790
+Itu setara dengan pendapatannya selama setahun.
+
+36
+00:02:02,690 --> 00:02:04,374
+Untungnya, Tether punya bantalan.
+
+37
+00:02:04,614 --> 00:02:10,034
+Per akhir September, asetnya lebih besar hampir $8 miliar dibanding kewajibannya.
+
+38
+00:02:10,534 --> 00:02:13,485
+Tether mengatakan, bantalan itu masih di atas
+
+39
+00:02:13,485 --> 00:02:16,108
+$6 miliar, dan USDT tetap dijamin penuh.
+
+40
+00:02:16,348 --> 00:02:19,909
+Tapi, Tether tidak menjelaskan bagaimana penurunan tadi ditutup.
+
+41
+00:02:20,409 --> 00:02:25,854
+Tether juga punya investasi lain hampir $20 miliar, di luar cadangan USDT.
+
+42
+00:02:26,094 --> 00:02:30,083
+Uang itu bisa dipakai menambal, tapi keputusannya ada di tangan Tether.
+
+43
+00:02:30,983 --> 00:02:32,284
+Lalu, siapa yang memeriksa?
+
+44
+00:02:32,524 --> 00:02:38,549
+Kantor akuntan KPMG sudah mengaudit laporan keuangan 2025, dan hasilnya bersih.
+
+45
+00:02:38,789 --> 00:02:41,435
+Tapi, laporan lengkapnya belum dibuka ke publik.
+
+46
+00:02:41,935 --> 00:02:47,230
+Lembaga pemeringkat S&P Global tetap memberi USDT nilai terendah untuk stabilitas.
+
+47
+00:02:47,470 --> 00:02:50,348
+Alasannya, porsi aset berisikonya terus bertambah.
+
+48
+00:02:51,148 --> 00:02:53,428
+Supaya adil, ada catatan baiknya juga.
+
+49
+00:02:53,668 --> 00:02:56,676
+Sejak Oktober, Tether sudah mencairkan sekitar
+
+50
+00:02:56,676 --> 00:02:59,227
+$12 miliar tanpa kendala yang terlihat.
+
+51
+00:02:59,467 --> 00:03:01,929
+Harga USDT pun tetap dekat satu dolar.
+
+52
+00:03:02,829 --> 00:03:06,039
+Tapi, ada satu hal yang jarang diketahui pemegang USDT.
+
+53
+00:03:06,279 --> 00:03:09,379
+Untuk menukar langsung ke Tether, minimalnya $100
+
+54
+00:03:09,379 --> 00:03:11,847
+ribu, dan akunnya harus disetujui dulu.
+
+55
+00:03:12,347 --> 00:03:15,651
+Artinya, bagi kebanyakan orang, jalan keluarnya adalah
+
+56
+00:03:15,651 --> 00:03:17,547
+menjual ke orang lain di bursa.
+
+57
+00:03:17,787 --> 00:03:21,378
+Selama ada yang mau membeli di harga satu dolar, semuanya lancar.
+
+58
+00:03:22,278 --> 00:03:24,704
+Kalau Anda memegang USDT, ingat tiga hal.
+
+59
+00:03:24,944 --> 00:03:29,272
+Pertama, ini bukan tabungan. Tidak ada bunga, dan tidak dijamin LPS.
+
+60
+00:03:29,772 --> 00:03:32,449
+Kedua, jangan simpan semua uang Anda di satu koin.
+
+61
+00:03:32,689 --> 00:03:35,585
+Ketiga, tunggu laporan cadangan Tether berikutnya,
+
+62
+00:03:35,585 --> 00:03:37,612
+yang biasanya terbit akhir Januari.
+
+63
+00:03:38,512 --> 00:03:39,680
+Jadi, dari mana uang Tether?
+
+64
+00:03:39,920 --> 00:03:42,492
+Dari bunga atas dolar yang dititipkan jutaan orang.
+
+65
+00:03:42,732 --> 00:03:45,904
+Untungnya untuk Tether. Risikonya, ikut Anda tanggung.
+
+66
+00:03:46,404 --> 00:03:47,797
+Anda pernah memegang USDT?
+
+67
+00:03:48,037 --> 00:03:49,509
+Tulis alasannya di komentar.

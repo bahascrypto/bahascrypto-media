@@ -1,0 +1,259 @@
+1
+00:00:00,600 --> 00:00:06,207
+Every day, one crypto company is estimated to earn more than 16 million dollars.
+
+2
+00:00:06,447 --> 00:00:09,636
+Its capital is other people's money. Maybe yours too.
+
+3
+00:00:10,136 --> 00:00:12,242
+Its name is Tether, the issuer of USDT.
+
+4
+00:00:12,482 --> 00:00:14,705
+The coin designed to stay at one dollar.
+
+5
+00:00:15,205 --> 00:00:18,277
+But as the year ended, its reserves came under question again.
+
+6
+00:00:18,517 --> 00:00:22,053
+So where does the money come from, and how strong is the backing?
+
+7
+00:00:22,953 --> 00:00:26,262
+Imagine you buy 100 dollars' worth of USDT.
+
+8
+00:00:26,502 --> 00:00:30,824
+Behind those coins are dollars that went to Tether. You hold the coins.
+
+9
+00:00:31,324 --> 00:00:32,713
+The coins sit still in your wallet.
+
+10
+00:00:32,953 --> 00:00:33,683
+The money does not.
+
+11
+00:00:34,183 --> 00:00:39,230
+Most of it is lent to the US government through short-term Treasury bills.
+
+12
+00:00:39,470 --> 00:00:42,493
+The US government pays interest. Tether collects it.
+
+13
+00:00:43,293 --> 00:00:46,895
+On that 100 dollars, it earns roughly 3 dollars a year.
+
+14
+00:00:47,135 --> 00:00:49,550
+Your share as a USDT holder? Zero.
+
+15
+00:00:50,450 --> 00:00:52,107
+Three dollars sounds small.
+
+16
+00:00:52,347 --> 00:00:56,392
+But about 170 billion USDT are in circulation.
+
+17
+00:00:56,892 --> 00:01:03,124
+Data site DefiLlama estimates its revenue at 507 million dollars in just 30 days.
+
+18
+00:01:03,364 --> 00:01:06,128
+That is about 17 million dollars every day.
+
+19
+00:01:06,628 --> 00:01:11,061
+For all of 2025, Tether reported 10 billion dollars in profit.
+
+20
+00:01:11,301 --> 00:01:14,112
+It has only about 300 employees.
+
+21
+00:01:15,012 --> 00:01:19,017
+If all the money sat somewhere safe, the story would end here.
+
+22
+00:01:19,257 --> 00:01:20,290
+But not all of it does.
+
+23
+00:01:20,790 --> 00:01:23,097
+Here are its reserves as of September 30.
+
+24
+00:01:23,337 --> 00:01:29,957
+Of every 100 dollars, about 73 are Treasury bills and cash-like assets.
+
+25
+00:01:30,457 --> 00:01:32,276
+About 10 dollars are in gold.
+
+26
+00:01:32,516 --> 00:01:34,435
+About 4 are in Bitcoin.
+
+27
+00:01:34,675 --> 00:01:38,942
+And the remaining 13 are loans, stocks and other investments.
+
+28
+00:01:39,742 --> 00:01:42,909
+Gold and Bitcoin can gain a lot. They can also fall.
+
+29
+00:01:43,149 --> 00:01:44,950
+And late this year, both did.
+
+30
+00:01:45,450 --> 00:01:51,123
+From late September to December 18, Bitcoin fell about 45 percent.
+
+31
+00:01:51,363 --> 00:01:53,359
+Gold fell more than 12 percent.
+
+32
+00:01:53,859 --> 00:01:56,499
+By CoinDesk's calculation, that could cut more
+
+33
+00:01:56,499 --> 00:01:59,139
+than 6 billion dollars from Tether's reserves.
+
+34
+00:01:59,379 --> 00:02:01,790
+That equals about a year of its revenue.
+
+35
+00:02:02,690 --> 00:02:04,374
+Fortunately, Tether has a cushion.
+
+36
+00:02:04,614 --> 00:02:07,324
+At the end of September, its assets exceeded
+
+37
+00:02:07,324 --> 00:02:10,034
+its liabilities by almost 8 billion dollars.
+
+38
+00:02:10,534 --> 00:02:16,108
+Tether says the cushion is still above 6 billion, and USDT remains fully backed.
+
+39
+00:02:16,348 --> 00:02:19,909
+But it has not explained how the decline was covered.
+
+40
+00:02:20,409 --> 00:02:23,196
+Tether also holds nearly 20 billion dollars
+
+41
+00:02:23,196 --> 00:02:25,854
+in investments outside the USDT reserves.
+
+42
+00:02:26,094 --> 00:02:30,083
+It could be used to fill a gap, but that decision is Tether's alone.
+
+43
+00:02:30,983 --> 00:02:32,284
+So who checks all this?
+
+44
+00:02:32,524 --> 00:02:38,549
+Accounting firm KPMG audited its 2025 statements and gave a clean opinion.
+
+45
+00:02:38,789 --> 00:02:41,435
+But the full report has not been made public.
+
+46
+00:02:41,935 --> 00:02:47,230
+Ratings agency S&P Global still gives USDT its lowest stability score.
+
+47
+00:02:47,470 --> 00:02:50,348
+The reason: its share of riskier assets keeps growing.
+
+48
+00:02:51,148 --> 00:02:53,428
+To be fair, there is good news too.
+
+49
+00:02:53,668 --> 00:02:56,315
+Since October, Tether has paid out about
+
+50
+00:02:56,315 --> 00:02:59,227
+12 billion dollars with no apparent trouble.
+
+51
+00:02:59,467 --> 00:03:01,929
+And USDT still trades close to one dollar.
+
+52
+00:03:02,829 --> 00:03:06,039
+But there is one thing few USDT holders know.
+
+53
+00:03:06,279 --> 00:03:09,198
+To redeem directly with Tether, the minimum is 100,000
+
+54
+00:03:09,198 --> 00:03:11,847
+dollars, and your account must be approved first.
+
+55
+00:03:12,347 --> 00:03:17,547
+So for most people, the way out is selling to someone else on an exchange.
+
+56
+00:03:17,787 --> 00:03:21,378
+As long as someone will buy at one dollar, all is well.
+
+57
+00:03:22,278 --> 00:03:24,704
+If you hold USDT, remember three things.
+
+58
+00:03:24,944 --> 00:03:29,272
+First, it is not a savings account. No interest, and no deposit insurance.
+
+59
+00:03:29,772 --> 00:03:32,449
+Second, don't keep all your money in one coin.
+
+60
+00:03:32,689 --> 00:03:37,612
+Third, watch for Tether's next reserve report, usually published in late January.
+
+61
+00:03:38,512 --> 00:03:39,680
+So where does Tether's money come from?
+
+62
+00:03:39,920 --> 00:03:42,492
+From interest on dollars handed over by millions of people.
+
+63
+00:03:42,732 --> 00:03:45,904
+The profit is Tether's. The risk, you share.
+
+64
+00:03:46,404 --> 00:03:47,797
+Have you ever held USDT?
+
+65
+00:03:48,037 --> 00:03:49,509
+Tell us why in the comments.
