@@ -1,0 +1,63 @@
+1
+00:00:00,250 --> 00:00:02,843
+Jaringan kripto ini memasang gembok paling canggih.
+
+2
+00:00:03,083 --> 00:00:07,276
+Dua puluh hari kemudian, sekitar Rp660 miliar hilang.
+
+3
+00:00:07,726 --> 00:00:08,864
+Namanya Bittensor.
+
+4
+00:00:09,104 --> 00:00:11,406
+Anehnya, gemboknya tidak rusak sama sekali.
+
+5
+00:00:11,856 --> 00:00:14,302
+Gembok baru ini dirancang tahan komputer kuantum.
+
+6
+00:00:14,542 --> 00:00:16,791
+Tapi, orang yang minta ganti gembok harus
+
+7
+00:00:16,791 --> 00:00:19,150
+membawa bukti, bahwa dia pemilik dompetnya.
+
+8
+00:00:19,600 --> 00:00:23,264
+Buktinya diperiksa oleh program komputer. Anggap saja, satpam.
+
+9
+00:00:23,714 --> 00:00:25,394
+Ternyata, satpam ini punya celah.
+
+10
+00:00:25,634 --> 00:00:29,375
+Perbaikannya sudah dirilis 15 Desember, tapi belum dipasang.
+
+11
+00:00:29,825 --> 00:00:31,707
+30 Desember, maling datang.
+
+12
+00:00:31,947 --> 00:00:35,672
+Dugaan kuatnya, dia membawa bukti palsu, dan satpamnya percaya.
+
+13
+00:00:36,122 --> 00:00:39,144
+Enam dompet diambil alih, dan lima di antaranya dikuras.
+
+14
+00:00:39,644 --> 00:00:41,150
+Jadi, yang gagal bukan gemboknya.
+
+15
+00:00:41,390 --> 00:00:42,423
+Tapi, satpamnya.
+
+16
+00:00:42,923 --> 00:00:44,755
+Cerita lengkapnya, di Bahas Crypto.

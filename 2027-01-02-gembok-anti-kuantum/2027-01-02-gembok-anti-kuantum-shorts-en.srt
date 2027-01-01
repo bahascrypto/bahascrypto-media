@@ -1,0 +1,59 @@
+1
+00:00:00,250 --> 00:00:02,843
+This crypto network installed its most advanced lock.
+
+2
+00:00:03,083 --> 00:00:07,276
+Twenty days later, about 36 million dollars was gone.
+
+3
+00:00:07,726 --> 00:00:08,864
+Its name is Bittensor.
+
+4
+00:00:09,104 --> 00:00:11,406
+Strangely, the lock was never broken.
+
+5
+00:00:11,856 --> 00:00:14,302
+The new lock was designed to resist quantum computers.
+
+6
+00:00:14,542 --> 00:00:19,150
+But anyone asking for a lock change must prove they own the wallet.
+
+7
+00:00:19,600 --> 00:00:23,264
+The proof is checked by a computer program. Think of it as a security guard.
+
+8
+00:00:23,714 --> 00:00:25,394
+It turned out the guard had a flaw.
+
+9
+00:00:25,634 --> 00:00:29,375
+A fix was released on December 15, but had not been installed.
+
+10
+00:00:29,825 --> 00:00:31,707
+On December 30, a thief arrived.
+
+11
+00:00:31,947 --> 00:00:35,672
+The evidence strongly suggests a fake proof was used, and the guard believed it.
+
+12
+00:00:36,122 --> 00:00:39,144
+Six wallets were taken over, and five of them were drained.
+
+13
+00:00:39,644 --> 00:00:41,150
+So it wasn't the lock that failed.
+
+14
+00:00:41,390 --> 00:00:42,423
+It was the guard.
+
+15
+00:00:42,923 --> 00:00:44,755
+The full story, on Bahas Crypto.
